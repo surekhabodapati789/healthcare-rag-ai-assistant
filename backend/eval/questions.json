@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is this healthcare document about?",
+    "expected": "The answer should summarize the main topic of the uploaded healthcare policy document."
+  },
+  {
+    "question": "What are the important rules mentioned in the document?",
+    "expected": "The answer should mention only rules found in the uploaded document."
+  },
+  {
+    "question": "Who is responsible for following this policy?",
+    "expected": "The answer should identify responsible people or say it is not found."
+  }
+]

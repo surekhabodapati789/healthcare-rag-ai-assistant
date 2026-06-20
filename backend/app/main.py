@@ -1,6 +1,5 @@
 from fastapi import FastAPI, HTTPException
 from backend.app.schemas import ChatRequest, ChatResponse
-from backend.app.memory import clear_chat_history
 from backend.app.rag_chain import answer_question
 from backend.app.agent import get_agent_response
 
@@ -30,8 +29,3 @@ def agent_chat(request: ChatRequest):
         }
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
-
-
-@app.delete("/chat/history")
-def clear_history():
-    return clear_chat_history()
