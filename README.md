@@ -118,3 +118,9 @@ Build image:
 
 ```bash
 docker build -t healthcare-rag-ai-assistant -f backend/Dockerfile .
+
+## Project Overview
+
+This project demonstrates an end-to-end RAG-based AI assistant for healthcare document question answering. It allows users to upload or use healthcare policy PDFs, converts them into chunks, generates embeddings, stores them in a FAISS vector database, retrieves relevant context, and generates source-grounded answers using an LLM.
+
+The goal of this project is to showcase practical AI engineering skills including LLM APIs, RAG, vector search, FastAPI backend development, agent tool calling, evaluation, memory, and Docker deployment.
